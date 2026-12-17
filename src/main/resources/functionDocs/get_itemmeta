@@ -517,4 +517,8 @@ Data components not yet supported in item meta:
 ! interact_animation
 | 26.3
 |
+|-
+! dispense_behavior
+| 26.4
+|
 |}

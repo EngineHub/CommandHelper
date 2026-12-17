@@ -39,6 +39,12 @@ public abstract class MCParticle<Concrete> extends DynamicEnum<MCParticle.MCVani
 					MSLog.GetLogger().e(MSLog.Tags.GENERAL,
 							test + " particle type was removed in 1.20.5. Converted to SPELL_MOB.", Target.UNKNOWN);
 					return MAP.get("SPELL_MOB");
+				case "SNOWBALL":
+				case "SNOW_SHOVEL":
+					MSLog.GetLogger().e(MSLog.Tags.GENERAL,
+							test + " particle type was removed in 26.4. Using a fallback."
+							+ " Change this to ITEM_CRACK with a SNOWBALL item and a speed around 0.07.", Target.UNKNOWN);
+					return MAP.get("ITEM_CRACK");
 
 				// The following only existed briefly as experimental API
 				case "DRIPPING_CHERRY_LEAVES":
@@ -130,8 +136,8 @@ public abstract class MCParticle<Concrete> extends DynamicEnum<MCParticle.MCVani
 		LAVA,
 		CLOUD,
 		REDSTONE,
-		SNOWBALL,
-		SNOW_SHOVEL,
+		SNOWBALL(MCVersion.MC1_0, MCVersion.MC26_3_X),
+		SNOW_SHOVEL(MCVersion.MC1_0, MCVersion.MC26_3_X),
 		SLIME,
 		HEART,
 		BARRIER(MCVersion.MC1_8, MCVersion.MC1_17_X),
@@ -239,6 +245,7 @@ public abstract class MCParticle<Concrete> extends DynamicEnum<MCParticle.MCVani
 		ORANGE_POPLAR_LEAVES(MCVersion.MC26_3),
 		RED_POPLAR_LEAVES(MCVersion.MC26_3),
 		YELLOW_POPLAR_LEAVES(MCVersion.MC26_3),
+		FREEZING(MCVersion.MC26_4),
 		UNKNOWN(MCVersion.NEVER);
 
 		private final MCVersion since;

@@ -70,6 +70,8 @@ public abstract class MCPotionType<Concrete> extends DynamicEnum<MCPotionType.MC
 		AWKWARD,
 		FIRE_RESISTANCE,
 		LONG_FIRE_RESISTANCE(MCVersion.MC1_20_2),
+		FREEZING(MCVersion.MC26_4),
+		LONG_FREEZING(MCVersion.MC26_4),
 		INFESTED(MCVersion.MC1_20_6),
 		INSTANT_DAMAGE(MCVersion.MC1_0, MCVersion.MC1_20_4, "HARMING"),
 		HARMING(MCVersion.MC1_20_6),

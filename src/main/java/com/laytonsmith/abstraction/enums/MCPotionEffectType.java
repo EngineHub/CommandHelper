@@ -114,7 +114,8 @@ public abstract class MCPotionEffectType<Concrete> extends DynamicEnum<MCPotionE
 		WEAVING(37, MCVersion.MC1_20_6),
 		OOZING(38, MCVersion.MC1_20_6),
 		INFESTED(39, MCVersion.MC1_20_6),
-		BREATH_OF_THE_NAUTILUS(40, MCVersion.MC1_21_11);
+		BREATH_OF_THE_NAUTILUS(40, MCVersion.MC1_21_11),
+		FREEZING(41, MCVersion.MC26_4);
 
 		private final int id;
 		private final MCVersion since;

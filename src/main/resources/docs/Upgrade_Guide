@@ -4,6 +4,11 @@ Where possible, any value changes are converted for backwards compatibility with
 ----
 
 == Minecraft 26.3 ==
+* The particles SNOWBALL and SNOW_SHOVEL are removed. They can be replaced with the particle ITEM_CRACK and the SNOWBALL item with a speed around 0.07.
+
+----
+
+== Minecraft 26.3 ==
 * Filled maps no longer have a color in item meta.
 
 ----

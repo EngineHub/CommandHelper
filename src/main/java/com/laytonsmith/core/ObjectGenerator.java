@@ -3128,6 +3128,26 @@ public class ObjectGenerator {
 					return geyserWaterBlocks;
 				}
 				return 1;
+			case CURRENT_DOWN:
+				if(pa.containsKey("radius")) {
+					Mixed d = pa.get("radius", t);
+					if(d.isInstanceOf(CDouble.TYPE)) {
+						return (float) ((CDouble) d).getDouble();
+					} else if(!(d instanceof CNull)) {
+						throw new CREIllegalArgumentException("Expected double for radius but found " + d, t);
+					}
+				}
+				break;
+			case BUBBLE_COLUMN_UP:
+				if(pa.containsKey("popchance")) {
+					Mixed d = pa.get("popchance", t);
+					if(d.isInstanceOf(CDouble.TYPE)) {
+						return (float) ((CDouble) d).getDouble();
+					} else if(!(d instanceof CNull)) {
+						throw new CREIllegalArgumentException("Expected double for popchance but found " + d, t);
+					}
+				}
+				break;
 		}
 		return null;
 	}

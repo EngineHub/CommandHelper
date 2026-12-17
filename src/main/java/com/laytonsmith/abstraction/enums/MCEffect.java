@@ -62,7 +62,7 @@ public enum MCEffect {
 	BAT_TAKEOFF,
 	BLAZE_SHOOT,
 	BOOK_PAGE_TURN,
-	BOW_FIRE,
+	BOW_FIRE, // deprecated in 26.4
 	BREWING_STAND_BREW,
 	CHORUS_FLOWER_DEATH,
 	CHORUS_FLOWER_GROW,
@@ -72,17 +72,20 @@ public enum MCEffect {
 	CRAFTER_FAIL, // Paper, added 1.20.4
 	DOOR_CLOSE, // deprecated in 1.19.3
 	DOOR_TOGGLE, // deprecated in 1.19.3
+	DROWNED_TO_ZOMBIE, // added in 26.4
 	ENDERDRAGON_GROWL,
 	ENDERDRAGON_SHOOT,
 	ENDEREYE_LAUNCH, // deprecated in 1.21
 	EXTINGUISH,
 	FENCE_GATE_CLOSE, // deprecated in 1.19.3
 	FENCE_GATE_TOGGLE, // deprecated in 1.19.3
-	FIREWORK_SHOOT,
+	FIREWORK_SHOOT, // deprecated in 26.4
+	FROSTBITE_TO_ZOMBIE, // added in 26.4
 	GHAST_SHOOT,
 	GHAST_SHRIEK,
 	GRINDSTONE_USE,
 	HUSK_CONVERTED_TO_ZOMBIE,
+	ICICLE_LAND, // added in 26.4
 	INSTANT_POTION_SPLASH, // Paper, added 26.3
 	IRON_DOOR_CLOSE, // deprecated in 1.19.3
 	IRON_DOOR_TOGGLE, // deprecated in 1.19.3
@@ -98,7 +101,7 @@ public enum MCEffect {
 	SKELETON_CONVERTED_TO_STRAY,
 	SMITHING_TABLE_USE,
 	SOUND_STOP_JUKEBOX_SONG, // Paper, added 1.20 - 1.20.4
-	SOUND_WITH_CHARGE_SHOT, // Paper, added 1.21
+	SOUND_WITH_CHARGE_SHOT, // Paper, added 1.21, deprecated in 26.4
 	SPELL_POTION_SPLASH, // Paper, added 26.3
 	STEP_SOUND, // Material for block type stepped on, deprecated for DESTROY_BLOCK in Paper 26.2
 	SULFUR_SPIKE_LAND, // Paper, added in 26.2
@@ -111,5 +114,6 @@ public enum MCEffect {
 	WITHER_SHOOT,
 	ZOMBIE_CONVERTED_TO_DROWNED,
 	ZOMBIE_CONVERTED_VILLAGER,
-	ZOMBIE_INFECT
+	ZOMBIE_INFECT,
+	ZOMBIE_TO_FROSTBITE, // added in 26.4
 }

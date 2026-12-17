@@ -2398,6 +2398,7 @@ public class EntityManagement {
 				case ZOMBIE:
 				case DROWNED:
 				case HUSK:
+				case FROSTBITE:
 					MCZombie zombie = (MCZombie) entity;
 					specArray.set(entity_spec.KEY_GENERIC_BABY, CBoolean.get(zombie.isBaby()), t);
 					if(Static.getServer().getMinecraftVersion().gte(MCVersion.MC1_19)) {
@@ -4150,6 +4151,7 @@ public class EntityManagement {
 				case ZOMBIE:
 				case DROWNED:
 				case HUSK:
+				case FROSTBITE:
 					MCZombie zombie = (MCZombie) entity;
 					for(String index : specArray.stringKeySet()) {
 						switch(index.toLowerCase()) {

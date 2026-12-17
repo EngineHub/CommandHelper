@@ -215,6 +215,15 @@ public class BukkitMCParticle extends MCParticle<Particle> {
 				} else {
 					return 1;
 				}
+			case CURRENT_DOWN:
+			case BUBBLE_COLUMN_UP:
+				if(Static.getServer().getMinecraftVersion().gte(MCVersion.MC26_4)) {
+					if(data instanceof Float) {
+						return data;
+					} else {
+						return 0.5F;
+					}
+				}
 		}
 		return null;
 	}

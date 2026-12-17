@@ -370,7 +370,7 @@ See {{function|get_mob_equipment}} body slot for stored block.
 |
 * %KEY_GENERIC_BABY%: Whether the zoglin is a baby.
 |- 
-| ZOMBIE, HUSK, DROWNED
+| ZOMBIE, HUSK, DROWNED, FROSTBITE
 | 
 * %KEY_GENERIC_BABY%: Whether the zombie is a baby.
 * %KEY_ZOMBIE_BREAK_DOORS%: Whether the zombie can break doors. (MC 1.19+)

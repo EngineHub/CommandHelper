@@ -1654,7 +1654,10 @@ public class Environment {
 					+ " \"duration\" integer in ticks."
 					+ "<br>GEYSER and GEYSER_PLUME (26.2) particles take \"water\" as a positive integer (defaults to 1)."
 					+ "<br>GEYSER_BASE and GEYSER_POOF (26.2) particles take \"water\" as a positive integer"
-					+ " (defaults to 1) and \"burst\" as a double (defaults to 1.0).";
+					+ " (defaults to 1) and \"burst\" as a double (defaults to 1.0)."
+					+ "<br>CURRENT_DOWN particles (as of 26.4) take a \"radius\" as a double (defaults to 0.5)."
+					+ "<br>BUBBLE_COLUMN_UP particles (as of 26.4) take a \"popchance\" as a double from 0.0 to 1.0"
+					+ " (defaults to 0.5).";
 		}
 
 		@Override

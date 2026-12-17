@@ -3,7 +3,7 @@ In general, the compatibility requirements, if not listed, are the same as the p
 The requirements for the latest builds are:
 
 * Java 16+
-* Paper (or Spigot) 1.16.5 - 26.3 (when used as a plugin)
+* Paper (or Spigot) 1.16.5 - 26.4.1 (when used as a plugin)
 
 CommandHelper may still be backwards and forward compatible to a large degree. Many of the advanced features that
 normally have hard dependencies on certain versions of external dependencies have been configured to "soft" fail.
@@ -18,8 +18,13 @@ Regardless, only the most current builds are officially supported.
 ! scope="col" width="63%" | Milestone
 ! scope="col" width="18%" | Compatibility
 |-
-| 3.3.5 build-668
+| 3.3.5 build-671
 |
+| Added support for Paper 26.4
+| Paper 1.16.5 - 26.4.1
+|-
+| 3.3.5 build-668
+| [https://github.com/EngineHub/CommandHelper/commit/0ca416c5298bb686407034c54db16909c4188f8d 0ca416c]
 | Added support for Paper 26.3
 | Paper 1.16.5 - 26.3
 |-

@@ -95,6 +95,9 @@ public enum MCVersion implements Version {
 	MC26_2_X,
 	MC26_3,
 	MC26_3_X,
+	MC26_4,
+	MC26_4_1,
+	MC26_4_X,
 	MC26_X,
 	MCX_X,
 	CURRENT,
@@ -102,7 +105,7 @@ public enum MCVersion implements Version {
 	NEVER;
 
 	public static final MCVersion EARLIEST_SUPPORTED = MC1_16_X;
-	public static final MCVersion LATEST_SUPPORTED = MC26_3;
+	public static final MCVersion LATEST_SUPPORTED = MC26_4_1;
 
 	public static MCVersion match(String[] source) {
 		String[] parts = new String[Math.min(3, source.length)];
