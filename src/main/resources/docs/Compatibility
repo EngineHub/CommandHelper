@@ -5,6 +5,10 @@ The requirements for the latest builds are:
 * Java 16+
 * Paper (or Spigot) 1.16.5 - 26.4.1 (when used as a plugin)
 
+The Microsoft SQL Server JDBC driver is now 12.6.5.jre11. Existing Windows integrated-authentication installations
+must rerun <code>mscript -- install-mssql-auth</code> from an administrator command prompt to install the matching
+native library, then restart the MethodScript process.
+
 CommandHelper may still be backwards and forward compatible to a large degree. Many of the advanced features that
 normally have hard dependencies on certain versions of external dependencies have been configured to "soft" fail.
 Individual components may not work, but in general CommandHelper should continue to function.

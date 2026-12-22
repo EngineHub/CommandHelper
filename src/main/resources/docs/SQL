@@ -195,7 +195,9 @@ also be added, and they are simply passed on as is.
 
 Username and password are optional in on premise SQL Server on Windows (as opposed to databases in Azure,
 where it is mandatory). Windows Authentication can be used instead, however, it requires extra server setup. To do so,
-simply run the <code>install-mssql-auth</code> from the command line.
+run <code>mscript -- install-mssql-auth</code> from an administrator command prompt. The native authentication
+library must match the bundled JDBC driver version. When updating from an older driver, rerun this command
+and restart the MethodScript process.
 
 Then, to use this authentication, simply add <code>"integratedSecurity": true</code> to your code, or
 <code>&lt;integratedSecurity&gt;true&lt;/integratedSecurity&gt;</code> to your profile.

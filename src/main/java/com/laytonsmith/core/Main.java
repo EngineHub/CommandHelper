@@ -1904,12 +1904,14 @@ public class Main {
 			String fname;
 			switch(bitdepth) {
 				case 32:
-					url = "https://repo1.maven.org/maven2/com/microsoft/sqlserver/mssql-jdbc_auth/8.2.2.x86/mssql-jdbc_auth-8.2.2.x86.dll";
-					fname = "mssql-jdbc_auth-8.2.2.x86.dll";
+					url = "https://repo1.maven.org/maven2/com/microsoft/sqlserver/mssql-jdbc_auth/"
+							+ "12.6.5.x86/mssql-jdbc_auth-12.6.5.x86.dll";
+					fname = "mssql-jdbc_auth-12.6.5.x86.dll";
 					break;
 				case 64:
-					url = "https://repo1.maven.org/maven2/com/microsoft/sqlserver/mssql-jdbc_auth/8.2.2.x64/mssql-jdbc_auth-8.2.2.x64.dll";
-					fname = "mssql-jdbc_auth-8.2.2.x64.dll";
+					url = "https://repo1.maven.org/maven2/com/microsoft/sqlserver/mssql-jdbc_auth/"
+							+ "12.6.5.x64/mssql-jdbc_auth-12.6.5.x64.dll";
+					fname = "mssql-jdbc_auth-12.6.5.x64.dll";
 					break;
 				default:
 					throw new Error();
