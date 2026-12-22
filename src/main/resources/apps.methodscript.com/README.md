@@ -1,5 +1,8 @@
-To generate the openapi spec from the TypeSpec, you must first install tsp.
+To generate the OpenAPI spec, run these commands from this directory:
 
-`npm install -g tsp`
+```sh
+npm ci
+npx --no-install tsp compile main.tsp --emit @typespec/openapi3
+```
 
-Then from this directory, run `npm install` then `tsp compile main.tsp --emit @typespec/openapi3`.
+This uses the compiler and libraries pinned in the lockfile.

@@ -27,14 +27,14 @@ using TypeSpec.Versioning;
 //   description: "Find out more about MethodScript",
 //   url: "https://methodscript.com",
 // })
-@TypeSpec.OpenAPI.info({
-  termsOfService: "apps.methodscript.com/terms",
-  license: {
+@TypeSpec.OpenAPI.info(#{
+  termsOfService: "https://apps.methodscript.com/terms",
+  license: #{
     name: "MIT",
     url: "https://opensource.org/licenses/MIT"
   },
 })
-@service({title: "MethodScript Apps"})
+@service(#{title: "MethodScript Apps"})
 @versioned(Service.Version)
 namespace Service;
 
